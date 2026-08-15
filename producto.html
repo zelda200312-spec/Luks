@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luky's | Limuo RJK 300</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Luky<span>'s</span></a>
+        <div class="cart-icon">
+            <span class="material-symbols-outlined">shopping_bag</span>
+            <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <a href="index.html" class="back-link">
+                <span class="material-symbols-outlined" style="font-size:18px;">arrow_back</span>
+                Volver al catálogo
+            </a>
+        </div>
+
+        <div class="container">
+            <div class="col-left">
+                <img src="https://cdn.claro.com.co/imagenes/v9/catalogo/646x1000/7021499.jpg" alt="Producto Principal" class="main-image">
+            </div>
+
+            <div class="col-right">
+                <span class="badge">NUEVO LANZAMIENTO</span>
+                <h1>Limuo RJK 300</h1>
+                <p class="price">$115.000 <span class="old-price">$175.800</span></p>
+
+                <p class="description">
+                    Reloj Digital - Acrobatic Dual Sense Aqua Proved. Envío gratis hoy.
+                </p>
+
+                <div class="quantity-selector">
+                    <button id="decrease">-</button>
+                    <input type="number" id="quantity" value="1" readonly>
+                    <button id="increase">+</button>
+                </div>
+
+                <button class="btn-buy" id="add-to-cart">AGREGAR AL CARRITO</button>
+
+                <p class="guarantee">🔒 Pago Seguro y Garantía de 30 días</p>
+            </div>
+        </div>
+    </header>
+
+    <script src="script.js"></script>
+</body>
+</html>
